@@ -3,7 +3,7 @@ Welcome to the areto-ui wiki!
 
 ## Remember
 
-'''
+```
 cd Android/Sdk/tools
 
 # Generate a new abs
@@ -13,4 +13,4 @@ cd Android/Sdk/tools
 # Launch the emulator with a specific abs
 ionic emulate android --target=Android511
 
-'''
+```
